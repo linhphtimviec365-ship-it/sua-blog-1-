@@ -1,0 +1,7 @@
+Flask==2.3.3
+openai==1.35.13
+beautifulsoup4==4.12.3
+requests==2.32.3
+python-dotenv==1.0.1
+nltk==3.8.1
+python_rdrsegmenter==1.0.0

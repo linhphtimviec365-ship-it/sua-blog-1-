@@ -1,0 +1,95 @@
+╔══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╗
+║                                                       BÁO CÁO THAY ĐỔI VĂN BẢN                                                       ║
+╠══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╣
+║ STT ║ TỪ GỐC                      ║ TỪ ĐÃ SỬA                   ║ NGUỒN        ║ THAY ĐỔI ║ NGỮ CẢNH                                 ║
+╠═════╬═════════════════════════════╬═════════════════════════════╬══════════════╬══════════╬══════════════════════════════════════════╣
+║ 1   ║ nếu như                     ║ nếu kiểu như                ║ DICTIONARY   ║ 1        ║  bán hàng online có thể thu về lợi nhu.. ║
+║ 2   ║ nếu                         ║ giả sử                      ║ DICTIONARY   ║ 1        ║  bán hàng online có thể thu về lợi nhu.. ║
+║ 3   ║ nhưng                       ║ tuy nhiên                   ║ DICTIONARY   ║ 1        ║ ...nh đồ ăn vặt online. Số vốn bỏ ra k.. ║
+║ 4   ║ chỉ với                     ║ chỉ bằng                    ║ DICTIONARY   ║ 1        ║ Có rất nhiều trường hợp các bạn trẻ kh.. ║
+║ 5   ║ nhưng                       ║ song                        ║ DICTIONARY   ║ 1        ║ ...p các bạn trẻ khởi nghiệp chỉ bằng .. ║
+║ 6   ║ rất                         ║ vô cùng                     ║ DICTIONARY   ║ 1        ║ Có rất nhiều trường hợp các bạn trẻ kh.. ║
+║ 7   ║ hoặc                        ║ hay                         ║ DICTIONARY   ║ 1        ║ Nếu không đủ vốn hoặc không có lãi, li.. ║
+║ 8   ║ Nếu                         ║ Giả sử                      ║ DICTIONARY   ║ 1        ║ Nếu không đủ vốn hay không có lãi, liệ.. ║
+║ 9   ║ Tuy nhiên                   ║ Nhưng                       ║ DICTIONARY   ║ 1        ║ ... các trang blog, diễn đàn, hay lập .. ║
+║ 10  ║ rất                         ║ thực sự                     ║ DICTIONARY   ║ 1        ║ Để quảng bá kinh doanh đồ ăn vặt onlin.. ║
+║ 11  ║ nếu                         ║ giả sử                      ║ DICTIONARY   ║ 1        ║ ... doanh đồ ăn vặt online là vô cùng .. ║
+║ 12  ║ như vậy                     ║ như thế                     ║ DICTIONARY   ║ 1        ║ ...c khoảng 5.000 đồng/củ rồi. Với ngô.. ║
+║ 13  ║ nếu như                     ║ nếu kiểu như                ║ DICTIONARY   ║ 1        ║  nếu như một ngày bạn tiêu thụ được 10.. ║
+║ 14  ║ nếu                         ║ giả sử                      ║ DICTIONARY   ║ 1        ║  nếu kiểu như một ngày bạn tiêu thụ đư.. ║
+║ 15  ║ nếu như                     ║ nếu kiểu như                ║ DICTIONARY   ║ 1        ║ ...mát mẻ vào mùa hè là một mặt hàng b.. ║
+║ 16  ║ hoặc                        ║ hay                         ║ DICTIONARY   ║ 1        ║ Các loại đồ uống như sữa đậu nành, sữa.. ║
+║ 17  ║ nếu                         ║ giả sử                      ║ DICTIONARY   ║ 1        ║ ...mát mẻ vào mùa hè là một mặt hàng b.. ║
+║ 18  ║ Vì vậy                      ║ Do đó                       ║ DICTIONARY   ║ 1        ║ ...vặt, vì họ là nhóm tiêu thụ đồ ăn v.. ║
+║ 19  ║ Tuy nhiên                   ║ Tuy vậy                     ║ DICTIONARY   ║ 1        ║ Tuy nhiên có một điều cần lưu ý đó chí.. ║
+║ 20  ║ nhưng                       ║ thế nhưng                   ║ DICTIONARY   ║ 1        ║ ...đây không phải là tập khách hàng tr.. ║
+║ 21  ║ rất                         ║ vô cùng                     ║ DICTIONARY   ║ 1        ║ ...ưng đây lại là đối tượng đông đảo c.. ║
+╠══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╣
+║ TỔNG KẾT: 21 thay đổi | Từ điển: 21 | AI API: 0                                                                                      ║
+╚══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+
+============================================================ CHI TIẾT ============================================================
+
+1. [DICTIONARY] nếu như → nếu kiểu như
+   Ngữ cảnh:  bán hàng online có thể thu về lợi nhuận cao nếu như bạn biết cách làm việc và lựa chọn đúng hướng đi ...
+----------------------------------------------------------------------------------------------------
+2. [DICTIONARY] nếu → giả sử
+   Ngữ cảnh:  bán hàng online có thể thu về lợi nhuận cao nếu kiểu như bạn biết cách làm việc và lựa chọn đúng ...
+----------------------------------------------------------------------------------------------------
+3. [DICTIONARY] nhưng → tuy nhiên
+   Ngữ cảnh: ...nh đồ ăn vặt online. Số vốn bỏ ra không quá nhiều nhưng nhờ vào sự quảng bá trên mạng internet hay các tr...
+----------------------------------------------------------------------------------------------------
+4. [DICTIONARY] chỉ với → chỉ bằng
+   Ngữ cảnh: Có rất nhiều trường hợp các bạn trẻ khởi nghiệp chỉ với vài triệu đồng nhưng nhờ biết cách khai thác phươ...
+----------------------------------------------------------------------------------------------------
+5. [DICTIONARY] nhưng → song
+   Ngữ cảnh: ...p các bạn trẻ khởi nghiệp chỉ bằng vài triệu đồng nhưng nhờ biết cách khai thác phương thức kinh doanh và...
+----------------------------------------------------------------------------------------------------
+6. [DICTIONARY] rất → vô cùng
+   Ngữ cảnh: Có rất nhiều trường hợp các bạn trẻ khởi nghiệp chỉ bằng...
+----------------------------------------------------------------------------------------------------
+7. [DICTIONARY] hoặc → hay
+   Ngữ cảnh: Nếu không đủ vốn hoặc không có lãi, liệu có thể tiếp tục duy trì được c...
+----------------------------------------------------------------------------------------------------
+8. [DICTIONARY] Nếu → Giả sử
+   Ngữ cảnh: Nếu không đủ vốn hay không có lãi, liệu có thể tiếp t...
+----------------------------------------------------------------------------------------------------
+9. [DICTIONARY] Tuy nhiên → Nhưng
+   Ngữ cảnh: ... các trang blog, diễn đàn, hay lập website riêng. Tuy nhiên không phải ai cũng biết cách kinh doanh đồ ăn vặt...
+----------------------------------------------------------------------------------------------------
+10. [DICTIONARY] rất → thực sự
+   Ngữ cảnh: Để quảng bá kinh doanh đồ ăn vặt online có rất nhiều cách nhưng thông thường mọi người hay tận d...
+----------------------------------------------------------------------------------------------------
+11. [DICTIONARY] nếu → giả sử
+   Ngữ cảnh: ... doanh đồ ăn vặt online là vô cùng cần thiết, bởi nếu không quảng bá, bạn không thể giới thiệu được sản...
+----------------------------------------------------------------------------------------------------
+12. [DICTIONARY] như vậy → như thế
+   Ngữ cảnh: ...c khoảng 5.000 đồng/củ rồi. Với ngô cũng tương tự như vậy. 
+----------------------------------------------------------------------------------------------------
+13. [DICTIONARY] nếu như → nếu kiểu như
+   Ngữ cảnh:  nếu như một ngày bạn tiêu thụ được 10 củ khoai, 10 bắp ng...
+----------------------------------------------------------------------------------------------------
+14. [DICTIONARY] nếu → giả sử
+   Ngữ cảnh:  nếu kiểu như một ngày bạn tiêu thụ được 10 củ khoai, ...
+----------------------------------------------------------------------------------------------------
+15. [DICTIONARY] nếu như → nếu kiểu như
+   Ngữ cảnh: ...mát mẻ vào mùa hè là một mặt hàng bạn nên thử sức nếu như có ý định bán hàng. Bạn có thể tự tay làm những đ...
+----------------------------------------------------------------------------------------------------
+16. [DICTIONARY] hoặc → hay
+   Ngữ cảnh: Các loại đồ uống như sữa đậu nành, sữa ngô hoặc các loại nước ấm cho cơ thể vào mùa đông hay mát ...
+----------------------------------------------------------------------------------------------------
+17. [DICTIONARY] nếu → giả sử
+   Ngữ cảnh: ...mát mẻ vào mùa hè là một mặt hàng bạn nên thử sức nếu kiểu như có ý định bán hàng. Bạn có thể tự tay là...
+----------------------------------------------------------------------------------------------------
+18. [DICTIONARY] Vì vậy → Do đó
+   Ngữ cảnh: ...vặt, vì họ là nhóm tiêu thụ đồ ăn vặt nhiều nhất. Vì vậy, việc kinh doanh đồ ăn vặt cho học sinh là một ý ...
+----------------------------------------------------------------------------------------------------
+19. [DICTIONARY] Tuy nhiên → Tuy vậy
+   Ngữ cảnh: Tuy nhiên có một điều cần lưu ý đó chính là đối tượng học s...
+----------------------------------------------------------------------------------------------------
+20. [DICTIONARY] nhưng → thế nhưng
+   Ngữ cảnh: ...đây không phải là tập khách hàng trung thành. Thế nhưng đây lại là đối tượng đông đảo chính vì thế mà rất...
+----------------------------------------------------------------------------------------------------
+21. [DICTIONARY] rất → vô cùng
+   Ngữ cảnh: ...ưng đây lại là đối tượng đông đảo chính vì thế mà rất dễ bán bởi càng đông thì tỷ lệ mua càng cao. 
+----------------------------------------------------------------------------------------------------
